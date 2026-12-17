@@ -784,6 +784,77 @@
                 font-size: 0.5em;
             }
         }
+        /* Related websites: compact footer navigation, separate from learning apps. */
+        .related-services {
+            max-width: 740px;
+            margin: 0 auto;
+            padding: 20px 0 0;
+            border-top: 1px solid rgba(141, 110, 99, 0.18);
+        }
+
+        .related-services-title {
+            color: #79665e;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .related-services-links {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 7px;
+            list-style: none;
+        }
+
+        .related-services-links a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 4px;
+            min-height: 44px;
+            height: 100%;
+            padding: 8px 9px;
+            border: 1px solid rgba(141, 110, 99, 0.13);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.35);
+            color: #705b52;
+            font-size: 0.78rem;
+            font-weight: 600;
+            line-height: 1.45;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .related-services-links a:hover,
+        .related-services-links a:focus-visible {
+            background: rgba(255, 255, 255, 0.85);
+            text-decoration: underline;
+        }
+
+        .related-services-links a:focus-visible {
+            outline: 2px solid #ad5194;
+            outline-offset: 2px;
+        }
+
+        .related-services-arrow {
+            color: #8d7469;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 768px) {
+            .related-services-links {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        /* Allow the last links to scroll clear of the existing fixed buttons. */
+        @media (max-width: 1100px) {
+            .related-services + .footer {
+                padding-bottom: 120px;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -1215,6 +1286,18 @@
                 </div>
             </div>
         </div>
+
+        <nav class="related-services" aria-labelledby="related-services-title">
+            <h2 class="related-services-title" id="related-services-title">JUKEN CAMP 関連サービス</h2>
+            <ul class="related-services-links">
+                <li><a href="https://okinawa-nyushi.jp/"><span>沖縄県立高校入試ナビ</span><span class="related-services-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://okinawa-koukou.jp/"><span>学校別データブック</span><span class="related-services-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://okinawa-goukaku.jp/"><span>合格判定シミュレーター</span><span class="related-services-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://okinawa-zukan.jp/"><span>高校ずかん</span><span class="related-services-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://okinawa-shikumi.jp/"><span>高校入試のしくみ</span><span class="related-services-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://juken-kakomon.online/"><span>過去問解説ライブラリ（塾生向け）</span><span class="related-services-arrow" aria-hidden="true">↗</span></a></li>
+            </ul>
+        </nav>
 
 <div class="footer">
     <p class="footer-text">JUKEN CAMP presents</p>
